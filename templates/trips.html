@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <h1>trips here</h1>
+
+    {% for trip in trips %}
+        <h3>{{trip.destination}}</h3>
+        <span>{{trip.traveller}}</span>
+        
+        <hr>
+    {% endfor %}
+ 
+{% endblock %}
